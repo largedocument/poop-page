@@ -1,0 +1,151 @@
+body{
+    
+    display: flex;
+    flex-direction: column;
+}
+
+body > *{padding-left: 300px;
+    padding-right: 300px;
+    padding-bottom:100px;
+}
+.header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 24px;
+    color: #F9FAF8;
+    background-color: #1F2937;
+    font: Roboto;
+}
+.title{
+    font-weight:bold;
+}
+.header > *{
+    padding-top: 10px;
+}
+.links{
+    display: flex;
+    justify-content: space-between;
+    font-size:18px;
+}
+.link{
+    padding-right:20px;
+}
+
+.awesome{
+    display: flex; 
+    justify-content: space-between;
+
+    background-color: #1F2937;
+}
+.text1{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.text2{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+.butt1{
+    background-color: #3882F6;
+    border-radius: 8px; /* or 999px for a pill shape */
+    border: none;
+    padding: 10px 30px;
+    color:#F9FAF8;
+    font-weight: bold;
+}
+.placeholder{
+    background-color: grey;
+}
+.placeholder>*{
+    padding-top:50px;
+    padding-bottom:50px;
+    padding-left:100px;
+    padding-right:100px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.infohead{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    padding-top: 50px;
+}
+.infoballs{
+    flex: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.infoball{
+    display: flex;
+    flex-direction: column;
+    padding: 10px 30px;
+}
+.infoballimg{
+    padding: 100px;
+    border-radius: 8px;
+    border-color: #3882F6;
+    border-width: 5px;
+    border-style: solid;
+}
+.quote{
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    padding-top: 50px;
+}
+.realquote{
+    
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+.thor{
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+}
+.sign{
+    display: flex;
+    padding-top: 50px;
+    background-color: #3882F6;
+    justify-content: space-between;
+    color: white;
+    margin:100px 300px;
+}
+.text5{
+    font-weight: bold;
+    font-size: 24px;
+}
+.butt2{
+    background-color: #3882F6;
+    border-radius: 8px; /* or 999px for a pill shape */
+    border: 5px solid white;
+    padding: 10px 30px;
+    color:#F9FAF8;
+    font-weight: bold;
+}
+.foot{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 18px;
+    color: #F9FAF8;
+    background-color: #1F2937;
+    font: Roboto;
+    padding-bottom: 50px;
+    padding-top: 50px;
+}
+a{
+    color: #F9FAF8;
+    text-decoration: none;
+}
